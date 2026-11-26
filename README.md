@@ -1,2 +1,5 @@
 # bitwise-hub
-Lightweight Zig utilities and helpers (bitwise-hub)
+
+Lightweight `Zig` utilities maintained by @weber3link.
+
+- Focus: Automating infrastructure so deployments feel uneventful.
